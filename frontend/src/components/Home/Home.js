@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import LoginPopup from "../LoginPopup/LoginPopup";
+import WalletConnect from "../../components/WalletConnect";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faUserCircle } from '@fortawesome/free-solid-svg-icons';
 import { useNavigate } from "react-router-dom";
@@ -71,6 +72,7 @@ export default function LandingPage() {
         <img src={logoImage} alt="My Banker" className="logo" />
         <nav>
           <ul className="nav-list">
+            <WalletConnect />
             {!isAuthenticated ? (
               <li className="nav-item" style={{ cursor: 'pointer' }} onClick={() => setShowLogin(true)}>
                 <FontAwesomeIcon icon={faUserCircle} />

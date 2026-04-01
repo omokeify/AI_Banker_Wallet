@@ -1,0 +1,61 @@
+/* wallet.css */
+
+.wallet-connect-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.wallet-btn-custom {
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+}
+
+.wallet-btn-custom:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: white;
+}
+
+.wallet-error-msg {
+  color: #ff4d4f;
+  font-size: 12px;
+  margin-left: 8px;
+  background-color: rgba(255, 77, 79, 0.1);
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.wallet-connected-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.wallet-address {
+  font-family: monospace;
+  font-size: 14px;
+  color: black;
+}
+
+.wallet-spinner {
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-left-color: white;
+  border-radius: 50%;
+  width: 14px;
+  height: 14px;
+  animation: spin 1s linear infinite;
+  display: inline-block;
+  margin-right: 6px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
